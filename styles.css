@@ -139,6 +139,10 @@ sup {
 .hero-inner {
   position: relative;
   isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(12rem, 32%);
+  align-items: center;
+  gap: clamp(1.8rem, 6vw, 5rem);
   padding-block: clamp(2.8rem, 5.1vw, 4.25rem);
 }
 
@@ -152,11 +156,21 @@ sup {
   object-position: 50% 46%;
   mix-blend-mode: screen;
   mask-image: linear-gradient(90deg, transparent 2%, black 50%, black 83%, transparent);
-  opacity: 0.77;
+  opacity: 0.5;
 }
 
 .hero-copy {
   max-width: 34rem;
+}
+
+.hero-portrait {
+  display: block;
+  justify-self: center;
+  width: min(100%, 180px);
+  height: auto;
+  border-radius: 0.48rem;
+  outline: 1px solid #dbe1ff70;
+  outline-offset: 0.42rem;
 }
 
 h1, h2 {
@@ -472,6 +486,29 @@ h2 {
     inset-inline-end: -1rem;
     width: 87%;
     opacity: 0.22;
+  }
+
+  .hero-inner {
+    grid-template-columns: minmax(0, 1fr) clamp(4rem, 24vw, 7rem);
+    gap: 0.95rem 0.9rem;
+  }
+
+  .hero-copy {
+    display: contents;
+  }
+
+  .hero-identity {
+    grid-area: 1 / 1;
+  }
+
+  .hero-portrait {
+    grid-area: 1 / 2;
+    outline-offset: 0.18rem;
+  }
+
+  .bio, .hero-links {
+    grid-column: 1 / -1;
+    margin-top: 0;
   }
 
   .news, .paper-with-figure, .background {
