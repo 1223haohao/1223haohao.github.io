@@ -15,3 +15,13 @@ For a site at `https://<username>.github.io/`, use a GitHub repository named `<u
 ## Assets
 
 The webfonts in `assets/fonts/` are distributed under the included SIL Open Font Licenses. The abstract point-cloud illustration was made with the built-in OpenAI image generator.
+
+Publication previews are resized JPEGs of the original figures. The source papers credit the figure authors.
+
+| Preview | Source | License |
+| --- | --- | --- |
+| Rethinking VLM Representation for VLA Initialization | [Lin et al., figure 1](https://arxiv.org/html/2605.25802v1#S1.F1) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| F1 | [Lv et al., figure 2](https://arxiv.org/html/2509.06951v2#S2.F2) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| STAR | [Li et al., figure 1](https://arxiv.org/html/2506.03863v3#S0.F1) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| KStar Diffuser | [Lv et al., figure 3](https://arxiv.org/html/2503.10743v1#S4.F3) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| RoboMP² | [Lv et al., figure 2](https://arxiv.org/html/2404.04929v2#S1.F2) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
